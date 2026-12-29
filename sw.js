@@ -1,6 +1,6 @@
 // Hält die App im Gerät vor, damit sie ohne Netz startet. Einträge und Antworten des Abgleichs laufen nie hier durch.
 const EIGENE = 'haushaltskasse-'; // unter derselben Adresse liegen andere Apps mit eigenen Vorräten
-const VORRAT = `${EIGENE}846c659ab9`;
+const VORRAT = `${EIGENE}5f7a0f25a1`;
 const DATEIEN = ['./', 'index.html', 'start.js', 'app.bin', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 const WARTE_MS = 5000; // bei schlechtem Empfang startet die App dann aus dem Vorrat
 
