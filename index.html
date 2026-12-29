@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Haushaltskasse</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self' https://*.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#171513" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e7e4df" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-title" content="Kasse">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark}body{margin:0;background:light-dark(#e7e4df,#171513);color:light-dark(#141210,#f3efe9);font:17px/1.45 system-ui,sans-serif}
+#sperre{max-width:520px;margin:auto;padding:12vh 16px;display:grid;gap:16px}#sperre h1{margin:0;font-size:34px;line-height:1.1}#sperre p{margin:0}
+#sperre input,#sperre button{font:inherit;color:inherit;min-height:50px;border-radius:4px;border:1px solid light-dark(#b9b2a8,#57504a);background:none;padding:8px 12px;width:100%;box-sizing:border-box}
+#sperre button{background:light-dark(#141210,#f3efe9);color:light-dark(#fff,#171513);font-weight:700;cursor:pointer}#sperre label{font-size:15px;display:grid;gap:6px}#sperre [role=alert]{color:light-dark(#b8301a,#ff7a5c)}
+</style>
+</head>
+<body>
+<form id="sperre" hidden novalidate>
+<h1>Gesperrt</h1>
+<p>Gib einmal den Schlüssel ein oder füge deinen Einladungslink ein. Er bleibt danach auf diesem Gerät.</p>
+<label>Schlüssel oder Link<input id="schluessel" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+<button>Öffnen</button>
+<p role="alert"></p>
+</form>
+<script src="start.js"></script>
+</body>
+</html>
