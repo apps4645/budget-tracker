@@ -3,7 +3,7 @@
 // „install“ den neuen Vorrat vollständig und geprüft an. Beim nächsten Öffnen läuft dann die neue Version.
 // Einträge und Antworten des Abgleichs laufen nie hier durch.
 const EIGENE = 'haushaltskasse-'; // unter derselben Adresse liegen andere Apps mit eigenen Vorräten
-const STEMPEL = 'd08f079780';
+const STEMPEL = 'd3669e424c';
 const VORRAT = EIGENE + STEMPEL;
 
 async function hole(datei, pruef) {
